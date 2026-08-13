@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Canonical home page for Hox Infotech.
+       Only the canonical "/" URL is listed — listing /index.html as well would
+       create a duplicate of the same page and split its ranking signals. -->
+  <url>
+    <loc>https://gokus369.github.io/Hox-Infotech/</loc>
+    <lastmod>2026-07-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://gokus369.github.io/Hox-Infotech/assets/images/hox-infotech-logo.png</image:loc>
+      <image:title>Hox Infotech</image:title>
+      <image:caption>Hox Infotech — technology training and software development company</image:caption>
+    </image:image>
+  </url>
+
+</urlset>
