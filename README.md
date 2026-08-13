@@ -63,9 +63,21 @@ Editing copy usually means editing `src/data/site.js` — not JSX.
 
 ## Deployment
 
-`.github/workflows/deploy.yml` builds on every push to `main` and publishes `dist/`.
-Switch **Settings → Pages → Build and deployment → Source** to **GitHub Actions**;
-the old "deploy from branch root" setting would publish the source, not the build.
+The site can no longer be served from the repo root — it has a build step, and
+`dist/` is what gets published. Pick **one** of these two routes; they need
+different **Settings → Pages → Build and deployment → Source** values.
+
+**Manual, from your machine:**
+
+```bash
+npm run deploy   # builds, then pushes dist/ to the gh-pages branch
+```
+
+Set the Pages source to **Deploy from a branch → `gh-pages` / (root)**.
+
+**Automatic, on every push to `main`:** `.github/workflows/deploy.yml` builds and
+publishes `dist/`. Set the Pages source to **GitHub Actions**. Delete the workflow
+file if you'd rather deploy by hand.
 
 `vite.config.js` uses a relative `base`, so the same `dist/` works from the repo
 root, from `/Hox-Infotech/`, and from a custom domain with no rebuild.
