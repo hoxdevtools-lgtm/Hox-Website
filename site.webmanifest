@@ -1,0 +1,20 @@
+{
+  "name": "Hox Infotech — Tech Courses, AI Tutor & Software Development",
+  "short_name": "Hox Infotech",
+  "description": "Hox Infotech (Hox) is a technology training and software development company offering job-ready courses, live classes, the Hox AI Tutor school platform and 100% placement assistance.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "lang": "en-IN",
+  "categories": ["education", "business", "productivity"],
+  "icons": [
+    {
+      "src": "assets/images/hox-infotech-logo.png",
+      "sizes": "360x360",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
